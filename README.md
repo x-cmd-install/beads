@@ -14,11 +14,11 @@ x install beads
 
 ## Code insight
 
-Total: **1,113,025** lines of code across **4710** files in the top 5 languages.
+Total: **1,115,454** lines of code across **4716** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,004,869 | 238,963 | 116,413 | 4234 |
+| Go | 1,007,298 | 239,827 | 116,628 | 4240 |
 | Json | 52,700 | 0 | 0 | 314 |
 | Yaml | 17,025 | 230 | 331 | 11 |
 | Python | 17,006 | 1,163 | 3,115 | 52 |
@@ -33,27 +33,27 @@ Total: **1,113,025** lines of code across **4710** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.4.0-rc.4` (2026-11-04)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 29,246 · **Forks**: 1,965 · **Open issues**: 3,032 · **Contributors**: 488
+- **Stars**: 29,283 · **Forks**: 1,972 · **Open issues**: 3,036 · **Contributors**: 488
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 3474 · **Open PRs**: 761 · **Closed issues**: 1962 · **Open issues**: 1070 · **Commits**: 11676
+- **Releases**: 115 · **Merged PRs**: 3478 · **Open PRs**: 764 · **Closed issues**: 1962 · **Open issues**: 1074 · **Commits**: 11680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 78 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 78 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for beads lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:48:31Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:31:42Z._
