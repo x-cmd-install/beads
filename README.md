@@ -33,27 +33,27 @@ Total: **1,150,298** lines of code across **4837** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-10)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 29,619 · **Forks**: 1,998 · **Open issues**: 3,071 · **Contributors**: 490
+- **Stars**: 29,636 · **Forks**: 2,000 · **Open issues**: 3,074 · **Contributors**: 490
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 3525 · **Open PRs**: 767 · **Closed issues**: 1992 · **Open issues**: 1079 · **Commits**: 11726
+- **Releases**: 116 · **Merged PRs**: 3527 · **Open PRs**: 771 · **Closed issues**: 1992 · **Open issues**: 1082 · **Commits**: 11728
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 11 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 77 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 76 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for beads lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:35:00Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:58:20Z._
