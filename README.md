@@ -32,28 +32,28 @@ Total: **1,150,841** lines of code across **4838** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.4.1-rc.2` (2026-12-10)
+- **Latest**: `v1.4.1-rc.3` (2026-12-10)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 29,734 · **Forks**: 2,003 · **Open issues**: 3,090 · **Contributors**: 489
+- **Stars**: 29,749 · **Forks**: 2,003 · **Open issues**: 3,093 · **Contributors**: 489
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 3540 · **Open PRs**: 812 · **Closed issues**: 1997 · **Open issues**: 1093 · **Commits**: 11731
+- **Releases**: 119 · **Merged PRs**: 3542 · **Open PRs**: 818 · **Closed issues**: 1998 · **Open issues**: 1095 · **Commits**: 11731
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 68 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 18 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 29 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 68 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for beads lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:06:21Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:44:46Z._
