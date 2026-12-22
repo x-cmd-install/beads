@@ -32,44 +32,44 @@ Total: **1,150,841** lines of code across **4838** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.4.1-rc.3` (2026-12-10)
+- **Latest**: `v1.4.2` (2026-12-21)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 29,749 · **Forks**: 2,003 · **Open issues**: 3,093 · **Contributors**: 489
+- **Stars**: 29,768 · **Forks**: 2,007 · **Open issues**: 3,094 · **Contributors**: 489
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 3542 · **Open PRs**: 818 · **Closed issues**: 1998 · **Open issues**: 1095 · **Commits**: 11731
+- **Releases**: 121 · **Merged PRs**: 3545 · **Open PRs**: 831 · **Closed issues**: 1998 · **Open issues**: 1096 · **Commits**: 11731
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 29 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 68 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 31 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [beads-v1.4.0.spdx.json](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads-v1.4.0.spdx.json) | 2.1 MiB | `other` |
-| [beads_1.4.0_android_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_android_arm64.tar.gz) | 51.8 MiB | `native/linux/arm64` |
-| [beads_1.4.0_contract_corpus.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_contract_corpus.tar.gz) | 4.0 KiB | `native/unknown` |
-| [beads_1.4.0_darwin_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_darwin_amd64.tar.gz) | 53.8 MiB | `native/darwin/x64` |
-| [beads_1.4.0_darwin_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_darwin_arm64.tar.gz) | 48.7 MiB | `native/darwin/arm64` |
-| [beads_1.4.0_freebsd_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_freebsd_amd64.tar.gz) | 33.6 MiB | `native/linux/x64` |
-| [beads_1.4.0_linux_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_linux_amd64.tar.gz) | 53.6 MiB | `native/linux/x64` |
-| [beads_1.4.0_linux_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_linux_arm64.tar.gz) | 49.6 MiB | `native/linux/arm64` |
-| [beads_1.4.0_windows_amd64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_windows_amd64.zip) | 54.4 MiB | `native/win/x64` |
-| [beads_1.4.0_windows_arm64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_windows_arm64.zip) | 31.9 MiB | `native/win/arm64` |
-| [checksums.txt](https://github.com/steveyegge/beads/releases/download/v1.4.0/checksums.txt) | 881 B | `other` |
+| [beads-v1.4.2.spdx.json](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads-v1.4.2.spdx.json) | 2.1 MiB | `other` |
+| [beads_1.4.2_android_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_android_arm64.tar.gz) | 52.1 MiB | `native/linux/arm64` |
+| [beads_1.4.2_contract_corpus.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_contract_corpus.tar.gz) | 4.1 KiB | `native/unknown` |
+| [beads_1.4.2_darwin_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_darwin_amd64.tar.gz) | 54.0 MiB | `native/darwin/x64` |
+| [beads_1.4.2_darwin_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_darwin_arm64.tar.gz) | 48.8 MiB | `native/darwin/arm64` |
+| [beads_1.4.2_freebsd_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_freebsd_amd64.tar.gz) | 34.7 MiB | `native/linux/x64` |
+| [beads_1.4.2_linux_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_linux_amd64.tar.gz) | 53.8 MiB | `native/linux/x64` |
+| [beads_1.4.2_linux_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_linux_arm64.tar.gz) | 49.8 MiB | `native/linux/arm64` |
+| [beads_1.4.2_windows_amd64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_windows_amd64.zip) | 54.6 MiB | `native/win/x64` |
+| [beads_1.4.2_windows_arm64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_windows_arm64.zip) | 33.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/steveyegge/beads/releases/download/v1.4.2/checksums.txt) | 881 B | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for beads lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:44:46Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:49:53Z._

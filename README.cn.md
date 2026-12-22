@@ -32,44 +32,44 @@ x install beads
 
 ## 发布
 
-- **最新版本**: `v1.4.1-rc.3` (2026-12-10)
+- **最新版本**: `v1.4.2` (2026-12-21)
 - **最近提交**: 2026-12-18
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 29,749 · **Fork**: 2,003 · **开放 issue**: 3,093 · **贡献者**: 489
+- **Star**: 29,768 · **Fork**: 2,007 · **开放 issue**: 3,094 · **贡献者**: 489
 
 ## 累计统计
 
-- **发布数**: 119 · **已合并 PR**: 3542 · **开放 PR**: 818 · **已关闭 issue**: 1998 · **开放 issue**: 1095 · **提交数**: 11731
+- **发布数**: 121 · **已合并 PR**: 3545 · **开放 PR**: 831 · **已关闭 issue**: 1998 · **开放 issue**: 1096 · **提交数**: 11731
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 29 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 68 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 31 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [beads-v1.4.0.spdx.json](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads-v1.4.0.spdx.json) | 2.1 MiB | `other` |
-| [beads_1.4.0_android_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_android_arm64.tar.gz) | 51.8 MiB | `native/linux/arm64` |
-| [beads_1.4.0_contract_corpus.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_contract_corpus.tar.gz) | 4.0 KiB | `native/unknown` |
-| [beads_1.4.0_darwin_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_darwin_amd64.tar.gz) | 53.8 MiB | `native/darwin/x64` |
-| [beads_1.4.0_darwin_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_darwin_arm64.tar.gz) | 48.7 MiB | `native/darwin/arm64` |
-| [beads_1.4.0_freebsd_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_freebsd_amd64.tar.gz) | 33.6 MiB | `native/linux/x64` |
-| [beads_1.4.0_linux_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_linux_amd64.tar.gz) | 53.6 MiB | `native/linux/x64` |
-| [beads_1.4.0_linux_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_linux_arm64.tar.gz) | 49.6 MiB | `native/linux/arm64` |
-| [beads_1.4.0_windows_amd64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_windows_amd64.zip) | 54.4 MiB | `native/win/x64` |
-| [beads_1.4.0_windows_arm64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.0/beads_1.4.0_windows_arm64.zip) | 31.9 MiB | `native/win/arm64` |
-| [checksums.txt](https://github.com/steveyegge/beads/releases/download/v1.4.0/checksums.txt) | 881 B | `other` |
+| [beads-v1.4.2.spdx.json](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads-v1.4.2.spdx.json) | 2.1 MiB | `other` |
+| [beads_1.4.2_android_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_android_arm64.tar.gz) | 52.1 MiB | `native/linux/arm64` |
+| [beads_1.4.2_contract_corpus.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_contract_corpus.tar.gz) | 4.1 KiB | `native/unknown` |
+| [beads_1.4.2_darwin_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_darwin_amd64.tar.gz) | 54.0 MiB | `native/darwin/x64` |
+| [beads_1.4.2_darwin_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_darwin_arm64.tar.gz) | 48.8 MiB | `native/darwin/arm64` |
+| [beads_1.4.2_freebsd_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_freebsd_amd64.tar.gz) | 34.7 MiB | `native/linux/x64` |
+| [beads_1.4.2_linux_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_linux_amd64.tar.gz) | 53.8 MiB | `native/linux/x64` |
+| [beads_1.4.2_linux_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_linux_arm64.tar.gz) | 49.8 MiB | `native/linux/arm64` |
+| [beads_1.4.2_windows_amd64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_windows_amd64.zip) | 54.6 MiB | `native/win/x64` |
+| [beads_1.4.2_windows_arm64.zip](https://github.com/steveyegge/beads/releases/download/v1.4.2/beads_1.4.2_windows_arm64.zip) | 33.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/steveyegge/beads/releases/download/v1.4.2/checksums.txt) | 881 B | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ beads 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:44:46Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:49:54Z._
