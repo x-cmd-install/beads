@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2251210,
       "digest": "sha256:152b71cfbc54a92c928111d0b049fbb5438327fba1ee715e370cde5000bc65d9",
-      "download_count": 4,
+      "download_count": 9,
       "created_at": "2026-12-21T21:18:46Z",
       "updated_at": "2026-12-21T21:18:47Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads-v1.4.2.spdx.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4151,
       "digest": "sha256:db0422f920da9e025c136093f5b69b543b55e7901df58ef9e43125e5aee1435e",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-21T21:10:48Z",
       "updated_at": "2026-12-21T21:10:48Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_contract_corpus.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 56631330,
       "digest": "sha256:cfbfdff8a78cba9b95177dc1090d0dc95f9b7dd658d123fc9423c4c83f95baeb",
-      "download_count": 105,
+      "download_count": 136,
       "created_at": "2026-12-21T21:17:43Z",
       "updated_at": "2026-12-21T21:17:45Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 51219636,
       "digest": "sha256:78456b1e8db1f77033b36237adcb77212c68882d57148eae7d530af0758e7673",
-      "download_count": 693,
+      "download_count": 858,
       "created_at": "2026-12-21T21:17:38Z",
       "updated_at": "2026-12-21T21:17:42Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 56362176,
       "digest": "sha256:14b7d8edd3c45a1799f45bdfdfcf1a57dd85a83ec05432d9bcc8f4eb434d676b",
-      "download_count": 5275,
+      "download_count": 7105,
       "created_at": "2026-12-21T21:10:28Z",
       "updated_at": "2026-12-21T21:10:30Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 52221340,
       "digest": "sha256:984bb87255cba294343b22cc2e783531edf2e08842a1eb4b5568313dd80f3318",
-      "download_count": 495,
+      "download_count": 637,
       "created_at": "2026-12-21T21:10:31Z",
       "updated_at": "2026-12-21T21:10:33Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_linux_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 57247542,
       "digest": "sha256:fe4598ffe48559523331ba009cf19eb35b88867e342e9706cce393d519349b6d",
-      "download_count": 798,
+      "download_count": 1221,
       "created_at": "2026-12-21T21:10:37Z",
       "updated_at": "2026-12-21T21:10:39Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_windows_amd64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 34555794,
       "digest": "sha256:1e4d6474041c50005f1e05fd311cf922439749ea561434c395d393628db14b81",
-      "download_count": 103,
+      "download_count": 125,
       "created_at": "2026-12-21T21:10:40Z",
       "updated_at": "2026-12-21T21:10:45Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/beads_1.4.2_windows_arm64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 881,
       "digest": "sha256:fcbf628e04d93802d809dbe484cbfbfe61ff6b7e9313f0756e47036d753347e9",
-      "download_count": 2920,
+      "download_count": 3514,
       "created_at": "2026-12-21T21:17:47Z",
       "updated_at": "2026-12-21T21:17:48Z",
       "browser_download_url": "https://github.com/gastownhall/beads/releases/download/v1.4.2/checksums.txt"
