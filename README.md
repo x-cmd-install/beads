@@ -38,22 +38,22 @@ Total: **1,150,841** lines of code across **4838** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,846 · **Forks**: 2,011 · **Open issues**: 3,111 · **Contributors**: 489
+- **Stars**: 29,861 · **Forks**: 2,013 · **Open issues**: 3,115 · **Contributors**: 489
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 3545 · **Open PRs**: 841 · **Closed issues**: 1999 · **Open issues**: 1112 · **Commits**: 11731
+- **Releases**: 121 · **Merged PRs**: 3545 · **Open PRs**: 846 · **Closed issues**: 1999 · **Open issues**: 1116 · **Commits**: 11731
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 30 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 65 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 64 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for beads lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:05:33Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:57:24Z._
