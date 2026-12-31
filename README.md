@@ -14,12 +14,12 @@ x install beads
 
 ## Code insight
 
-Total: **1,208,885** lines of code across **5131** files in the top 5 languages.
+Total: **1,209,394** lines of code across **5132** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,097,622 | 256,439 | 123,178 | 4549 |
-| Json | 54,819 | 0 | 0 | 416 |
+| Go | 1,098,122 | 256,567 | 123,210 | 4550 |
+| Json | 54,828 | 0 | 0 | 416 |
 | Yaml | 17,568 | 268 | 351 | 11 |
 | Python | 17,101 | 1,164 | 3,127 | 53 |
 | Sh | 11,510 | 3,609 | 1,644 | 102 |
@@ -32,44 +32,44 @@ Total: **1,208,885** lines of code across **5131** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.0` (2026-12-30)
-- **Last commit**: 2026-12-29
+- **Latest**: `v1.5.1` (2026-12-30)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 29,956 · **Forks**: 2,023 · **Open issues**: 3,148 · **Contributors**: 491
+- **Stars**: 29,974 · **Forks**: 2,028 · **Open issues**: 3,153 · **Contributors**: 490
 
 ## Totals (cumulative)
 
-- **Releases**: 125 · **Merged PRs**: 3616 · **Open PRs**: 842 · **Closed issues**: 2020 · **Open issues**: 1128 · **Commits**: 11782
+- **Releases**: 126 · **Merged PRs**: 3622 · **Open PRs**: 849 · **Closed issues**: 2020 · **Open issues**: 1133 · **Commits**: 11787
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 18 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 33 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 66 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 67 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [beads-v1.5.0.spdx.json](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads-v1.5.0.spdx.json) | 2.2 MiB | `other` |
-| [beads_1.5.0_android_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_android_arm64.tar.gz) | 53.2 MiB | `native/linux/arm64` |
-| [beads_1.5.0_contract_corpus.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_contract_corpus.tar.gz) | 13.0 KiB | `native/unknown` |
-| [beads_1.5.0_darwin_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_darwin_amd64.tar.gz) | 55.1 MiB | `native/darwin/x64` |
-| [beads_1.5.0_darwin_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_darwin_arm64.tar.gz) | 49.9 MiB | `native/darwin/arm64` |
-| [beads_1.5.0_freebsd_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_freebsd_amd64.tar.gz) | 35.8 MiB | `native/linux/x64` |
-| [beads_1.5.0_linux_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_linux_amd64.tar.gz) | 55.0 MiB | `native/linux/x64` |
-| [beads_1.5.0_linux_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_linux_arm64.tar.gz) | 50.9 MiB | `native/linux/arm64` |
-| [beads_1.5.0_windows_amd64.zip](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_windows_amd64.zip) | 55.7 MiB | `native/win/x64` |
-| [beads_1.5.0_windows_arm64.zip](https://github.com/steveyegge/beads/releases/download/v1.5.0/beads_1.5.0_windows_arm64.zip) | 34.0 MiB | `native/win/arm64` |
-| [checksums.txt](https://github.com/steveyegge/beads/releases/download/v1.5.0/checksums.txt) | 881 B | `other` |
+| [beads-v1.5.1.spdx.json](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads-v1.5.1.spdx.json) | 2.2 MiB | `other` |
+| [beads_1.5.1_android_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_android_arm64.tar.gz) | 53.2 MiB | `native/linux/arm64` |
+| [beads_1.5.1_contract_corpus.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_contract_corpus.tar.gz) | 13.0 KiB | `native/unknown` |
+| [beads_1.5.1_darwin_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_darwin_amd64.tar.gz) | 55.1 MiB | `native/darwin/x64` |
+| [beads_1.5.1_darwin_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_darwin_arm64.tar.gz) | 49.9 MiB | `native/darwin/arm64` |
+| [beads_1.5.1_freebsd_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_freebsd_amd64.tar.gz) | 35.8 MiB | `native/linux/x64` |
+| [beads_1.5.1_linux_amd64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_linux_amd64.tar.gz) | 55.0 MiB | `native/linux/x64` |
+| [beads_1.5.1_linux_arm64.tar.gz](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_linux_arm64.tar.gz) | 50.9 MiB | `native/linux/arm64` |
+| [beads_1.5.1_windows_amd64.zip](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_windows_amd64.zip) | 55.7 MiB | `native/win/x64` |
+| [beads_1.5.1_windows_arm64.zip](https://github.com/steveyegge/beads/releases/download/v1.5.1/beads_1.5.1_windows_arm64.zip) | 34.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/steveyegge/beads/releases/download/v1.5.1/checksums.txt) | 881 B | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for beads lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:34:50Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:27:01Z._
